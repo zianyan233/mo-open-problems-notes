@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these verification artifacts or cite any mathematical notes/reports in this collection, please cite using these metadata."
+title: "Open Math & TCS Problems: Formal Refutations, Partial Theorems, and Exact Bounds"
+version: "1.0.0"
+authors:
+  - family-names: Wang
+    given-names: Yuanhongde
+    orcid: "https://orcid.org/0009-0002-0915-1481"
+repository-code: "https://github.com/zianyan233/mo-open-problems-notes"
+url: "https://github.com/zianyan233/mo-open-problems-notes/releases/tag/v1.0"
+license:
+  - MIT
+  - CC-BY-4.0
+date-released: 2026-12-07
+keywords:
+  - open math problems
+  - Lean 4
+  - formal verification
+  - combinatorics
+  - theoretical computer science
+  - fair division
+  - statistical physics
+  - MathOverflow
+preferred-citation:
+  type: generic
+  title: "Open Math & TCS Problems: Formal Refutations, Partial Theorems, and Exact Bounds"
+  authors:
+    - family-names: Wang
+      given-names: Yuanhongde
+      orcid: "https://orcid.org/0009-0002-0915-1481"
+  year: 2026
+  license: CC-BY-4.0
+  url: "https://github.com/zianyan233/mo-open-problems-notes/releases/tag/v1.0"

@@ -1,6 +1,10 @@
 # Open Math & TCS Problems: Formal Refutations, Partial Theorems, and Exact Bounds
 
-**Author:** Yuanhongde Wang (王袁宏德)
+<!-- ZENODO_DOI_BADGE_PLACEHOLDER: replace after Zenodo Release mints DOI, e.g.:
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+-->
+
+**Author:** Yuanhongde Wang (王袁宏德) · ORCID: [`0009-0002-0915-1481`](https://orcid.org/0009-0002-0915-1481)
 
 This repository collects a complete Lean 4 kernel-verified refutation (`mo-456293`) together with reproducible partial theorems, literature audits, and exact computational certificates across ten additional open problems in theoretical computer science, combinatorics, combinatorial games, fair division, and statistical physics.
 
@@ -71,4 +75,13 @@ This repository collects a complete Lean 4 kernel-verified refutation (`mo-45629
 
 ---
 
-*(See also [`truthful-nonexcludable-cake-sharing`](https://github.com/zianyan233/truthful-nonexcludable-cake-sharing) for the complete preprint, exact polynomial-time algorithm, and Lean 4 formalizations answering MathOverflow 386375.)*
+## Licensing & Citation
+
+- **Code, Lean 4 formalizations, C++/Python verifiers, and certificates:** Licensed under the [MIT License](LICENSE) (© 2026 Yuanhongde Wang).
+- **Research reports and mathematical notes (`*/report.md` and documentation):** © 2026 Yuanhongde Wang, licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-NOTES) (`https://creativecommons.org/licenses/by/4.0/`). Any redistribution or adaptation must preserve attribution to the author (`Yuanhongde Wang`, ORCID `0009-0002-0915-1481`).
+
+Cite Yuanhongde Wang (王袁宏德, ORCID `0009-0002-0915-1481`), *Open Math & TCS Problems: Formal Refutations, Partial Theorems, and Exact Bounds* (see [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json)).
+
+---
+
+*(See also [`truthful-nonexcludable-cake-sharing`](https://github.com/zianyan233/truthful-nonexcludable-cake-sharing) — DOI [`10.5281/zenodo.24920768`](https://doi.org/10.5281/zenodo.24920768) — for the standalone preprint, exact polynomial-time algorithm, and Lean 4 formalizations answering MathOverflow 386375 and Bei–Lu–Suksompong Theorem 6.2.)*
