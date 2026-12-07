@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+.codex-tasks/
+mo-401753/game_search
+*.o
+*.out

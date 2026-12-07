@@ -1,0 +1,84 @@
+Exact transforms; conventions F=P/Q and R=mn/k.
+k=1, all m,n >= 1: F(z)=mn/(mn-z), pole mn, no numerator roots.
+k=3 symbolic identity: with Q from (36), P=(m)_3*(n)_3*[(mn-2z)((m-1)n-z)(m(n-1)-z)-z^2], falling factorials.
+(k,m,n) = (2, 2, 2), R = 2, mean = 5/4
+  P(z) = 8 - 2*z
+  Q(z) = (2 - z)^3
+  root = 4.000000000000000, multiplicity = 1
+  numerator roots in closed disk = 0 (exact Schur and certified Pellet tests)
+(k,m,n) = (2, 2, 3), R = 3, mean = 3/4
+  P(z) = 36 - 6*z
+  Q(z) = (3 - z)^2*(4 - z)
+  root = 6.000000000000000, multiplicity = 1
+  numerator roots in closed disk = 0 (exact Schur and certified Pellet tests)
+(k,m,n) = (2, 3, 3), R = 9/2, mean = 4/9
+  P(z) = 324 - 36*z
+  Q(z) = (9 - 2*z)*(6 - z)^2
+  root = 9.000000000000000, multiplicity = 1
+  numerator roots in closed disk = 0 (exact Schur and certified Pellet tests)
+(k,m,n) = (3, 3, 3), R = 3, mean = 49/36
+  P(z) = 972 - 540*z + 96*z^2 - 6*z^3
+  Q(z) = (3 - z)^5*(4 - z)
+  root = [3.508501484704074 +/- 1.71e-16], multiplicity = 1
+  root = [6.245749257647963 +/- 8.53e-17] + [2.676597676808270 +/- 1.90e-16]j, multiplicity = 1
+  root = [6.245749257647963 +/- 8.53e-17] + [-2.676597676808270 +/- 1.90e-16]j, multiplicity = 1
+  numerator roots in closed disk = 0 (exact Schur and certified Pellet tests)
+(k,m,n) = (2, 2, 4), R = 4, mean = 13/24
+  P(z) = 96 - 12*z
+  Q(z) = (4 - z)^2*(6 - z)
+  root = 8.000000000000000, multiplicity = 1
+  numerator roots in closed disk = 0 (exact Schur and certified Pellet tests)
+(k,m,n) = (2, 3, 4), R = 6, mean = 23/72
+  P(z) = 432 - 36*z
+  Q(z) = (6 - z)*(8 - z)*(9 - z)
+  root = 12.00000000000000, multiplicity = 1
+  numerator roots in closed disk = 0 (exact Schur and certified Pellet tests)
+(k,m,n) = (3, 3, 4), R = 4, mean = 65/72
+  P(z) = 20736 - 8352*z + 1080*z^2 - 48*z^3
+  Q(z) = (4 - z)^3*(9 - 2*z)*(6 - z)^2
+  root = [4.979300927317721 +/- 3.01e-16], multiplicity = 1
+  root = [8.760349536341139 +/- 3.50e-16] + [3.164718448972353 +/- 1.34e-16]j, multiplicity = 1
+  root = [8.760349536341139 +/- 3.50e-16] + [-3.164718448972353 +/- 1.34e-16]j, multiplicity = 1
+  numerator roots in closed disk = 0 (exact Schur and certified Pellet tests)
+(k,m,n) = (2, 4, 4), R = 8, mean = 11/48
+  P(z) = 1152 - 72*z
+  Q(z) = (8 - z)*(12 - z)^2
+  root = 16.00000000000000, multiplicity = 1
+  numerator roots in closed disk = 0 (exact Schur and certified Pellet tests)
+
+Additional exact example
+(k,m,n) = (4, 4, 4), R = 4, mean = 205/144
+  P(z) = 5308416 - 4681728*z + 1681920*z^2 - 317472*z^3 + 33696*z^4 - 1944*z^5 + 48*z^6
+  Q(z) = (4 - z)^7*(9 - 2*z)*(6 - z)^2
+  root = [4.301228710577996 +/- 2.80e-16], multiplicity = 1
+  root = [10.87925274095400 +/- 3.85e-15], multiplicity = 1
+  root = [5.092556516571679 +/- 2.21e-16] + [0.3831753771061366 +/- 9.60e-19]j, multiplicity = 1
+  root = [5.092556516571679 +/- 2.21e-16] + [-0.3831753771061366 +/- 9.60e-19]j, multiplicity = 1
+  root = [7.567202757662321 +/- 2.81e-16] + [5.775311280922986 +/- 4.13e-16]j, multiplicity = 1
+  root = [7.567202757662321 +/- 2.81e-16] + [-5.775311280922986 +/- 4.13e-16]j, multiplicity = 1
+  numerator roots in closed disk = 0 (exact Schur and certified Pellet tests)
+
+Uniform fixed-k boundary certificates over m,n >= k
+Entries are (bidegree in m-k,n-k, number of terms, smallest nonzero coefficient).
+  k=4: P(-R), P(R), signed primitive resultant = (((3, 3), 16, 7875), ((3, 3), 16, 27), ((15, 15), 256, 65426447165625))
+  k=5: P(-R), P(R), signed primitive resultant = (((6, 6), 49, 256048128), ((6, 6), 49, 27648), ((54, 54), 3025, 32337248371428383225620807591053773921598762387753186361344))
+  k=6: P(-R), P(R), signed primitive resultant = (((10, 10), 121, 31946745600), ((10, 10), 121, 50000), ((140, 140), 19881, 359660745687140858773573603744657883475129734958078188549823064531203594863090073600000000000000000000000))
+  k=7: P(-R), P(R), signed primitive resultant = (((15, 15), 256, 385688215140433920000), ((15, 15), 256, 4031078400000), ((300, 300), 90601, 7506378770690701418838830776991864022469121562189087420584507107295965516754452060504628767615888022248910680262273976359007038039769493484162422217942772982944652160313069849427239977031777265854476111528238763142003362926895694131634872878394421193022073588108924765852116018360798011488993280000000000000000000000000000000000000000))
+  k=8: P(-R), P(R), signed primitive resultant = (((21, 21), 484, 1574285273002981679765625), ((21, 21), 484, 50655615215625), ((567, 567), 322624, 544536220216766184401266719595362560174991870130424434091511769002263375664568889385890373359478575939506789900719895212633074406610277899889393387901160241221778239009777777107751874480668337840813278741084443883516088242084905502685200863310494344435678774009516738233973722844697192464508601295855931706112630022926511169709031900576497618441713427483830894002611836297362865763570038460824660295964353907852661116479532991200546409929584086036983525780930378142572851128732906614109132714673933151061646640300750732421875))
+
+Rectangular grid: all 4 <= k <= m <= n <= 20
+  cases by number of interior roots = {0: 969}
+  cases by Graeffe iterations = {2: 142, 3: 254, 4: 234, 5: 173, 6: 105, 7: 42, 8: 15, 9: 4}
+  cases by working precision in bits = {128: 807, 512: 160, 2048: 2}
+  positive counts = []
+
+Larger cases: k in {21,24,28,32,36,40}, (m,n) = (k,k),(k,k+1),(k,2k),(k+3,k+9)
+  cases by number of interior roots = {0: 24}
+  cases by Graeffe iterations = {7: 6, 8: 6, 9: 3, 10: 5, 11: 4}
+  cases by working precision in bits = {512: 2, 2048: 19, 8192: 3}
+  positive counts = []
+
+Near-boundary example (40,40,40)
+  Closed disk of radius 40019/1000: 0 roots (13 Graeffe steps, 8192 bits).
+  P(40.019) > 0 and P(40.020) < 0 by exact rational evaluation.
+  40.019 < minimum zero modulus < 40.020. A real zero lies in that interval.
