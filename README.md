@@ -1,8 +1,6 @@
 # Open Math & TCS Problems: Formal Refutations, Partial Theorems, and Exact Bounds
 
-<!-- ZENODO_DOI_BADGE_PLACEHOLDER: replace after Zenodo Release mints DOI, e.g.:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24922207.svg)](https://doi.org/10.5281/zenodo.24922207)
 
 **Author:** Yuanhongde Wang (王袁宏德) · ORCID: [`0009-0002-0915-1481`](https://orcid.org/0009-0002-0915-1481)
 
@@ -80,7 +78,7 @@ This repository collects a complete Lean 4 kernel-verified refutation (`mo-45629
 - **Code, Lean 4 formalizations, C++/Python verifiers, and certificates:** Licensed under the [MIT License](LICENSE) (© 2026 Yuanhongde Wang).
 - **Research reports and mathematical notes (`*/report.md` and documentation):** © 2026 Yuanhongde Wang, licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-NOTES) (`https://creativecommons.org/licenses/by/4.0/`). Any redistribution or adaptation must preserve attribution to the author (`Yuanhongde Wang`, ORCID `0009-0002-0915-1481`).
 
-Cite Yuanhongde Wang (王袁宏德, ORCID `0009-0002-0915-1481`), *Open Math & TCS Problems: Formal Refutations, Partial Theorems, and Exact Bounds* (see [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json)).
+Cite Yuanhongde Wang (王袁宏德, ORCID `0009-0002-0915-1481`), *Open Math & TCS Problems: Formal Refutations, Partial Theorems, and Exact Bounds*, DOI: [`10.5281/zenodo.24922207`](https://doi.org/10.5281/zenodo.24922207) (see [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json)).
 
 ---
 
