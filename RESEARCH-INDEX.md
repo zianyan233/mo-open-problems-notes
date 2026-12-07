@@ -8,11 +8,11 @@
 
 [MathOverflow 原题](https://mathoverflow.net/questions/386375/function-of-two-sets) · [GitHub 项目](https://github.com/zianyan233/truthful-nonexcludable-cake-sharing) · [论文 PDF](https://github.com/zianyan233/truthful-nonexcludable-cake-sharing/blob/main/paper/main.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24920768)
 
-## 预印本（13 篇）
+## 预印本（18 篇）
 
 各仓库的 README 记录了对应的代码、证书及形式化验证范围。
 
-### 公平分配与机制设计
+### 公平分配、机制设计与博弈
 
 - [Non-Excludable Truthful Cake Sharing Beyond Position-Obliviousness: Polynomial-Time Realization, Strictness Boundaries, and Welfare Separation](https://github.com/zianyan233/truthful-nonexcludable-cake-sharing) · [PDF](https://github.com/zianyan233/truthful-nonexcludable-cake-sharing/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24920768)
 - [A Polynomial-Time 5/6-EPMMS Algorithm and Improved Simultaneous PMMS–EFX Guarantees](https://github.com/zianyan233/epmms-fair-allocation) · [PDF](https://github.com/zianyan233/epmms-fair-allocation/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24930288)
@@ -20,6 +20,8 @@
 - [Sharp Guarantees for Layered Drafting, Penalized Nash Welfare, and Fixed-Agent Exact EF1 with EFkX](https://github.com/zianyan233/efkx-ef1-fair-allocation) · [PDF](https://github.com/zianyan233/efkx-ef1-fair-allocation/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24931478)
 - [An 11/8-Approximation and Exact Certificates for Strategyproof Facility Location on a Circle](https://github.com/zianyan233/circle-facility-location) · [PDF](https://github.com/zianyan233/circle-facility-location/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24922314)
 - [Unrestricted Randomized Bounds for Euclidean Facility Location under Lp Social Cost](https://github.com/zianyan233/euclidean-lp-facility-location) · [PDF](https://github.com/zianyan233/euclidean-lp-facility-location/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24922330)
+- [Doubled Logarithmic and Improved Five-Agent Inapproximability Bounds for Maximin Share Allocations](https://github.com/zianyan233/mms-inapproximability-bounds) · [PDF](https://github.com/zianyan233/mms-inapproximability-bounds/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24934456)
+- [Exact Tightness of the Repair-LP Template for Symmetric Approximate Nash Equilibria](https://github.com/zianyan233/symmetric-nash-tightness) · [PDF](https://github.com/zianyan233/symmetric-nash-tightness/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24934658)
 
 ### 在线算法与社会选择
 
@@ -28,11 +30,14 @@
 - [Separating Arrival-Time Incentive Compatibility from Position-Server Fairness in Online Bipartite Matching](https://github.com/zianyan233/online-ic-matching) · [PDF](https://github.com/zianyan233/online-ic-matching/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24931469)
 - [Sharper Bounds for Pairwise-Independent Prophet Inequalities](https://github.com/zianyan233/pairwise-independent-prophet) · [PDF](https://github.com/zianyan233/pairwise-independent-prophet/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24927837)
 - [Prophet Inequalities with Conservative Predictions of Unknown Quality](https://github.com/zianyan233/prophet-conservative-prediction) · [PDF](https://github.com/zianyan233/prophet-conservative-prediction/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24922336)
+- [An Exact Sublinear-Exponent Characterization for Approximately Truthful Calibration Measures](https://github.com/zianyan233/truthful-calibration-threshold) · [PDF](https://github.com/zianyan233/truthful-calibration-threshold/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24934448)
+- [Refuting Conjecture 21 and Separating Policy Classes in Pandora's Box with Disappearing Boxes](https://github.com/zianyan233/pandora-disappearing-boxes) · [PDF](https://github.com/zianyan233/pandora-disappearing-boxes/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24934463)
 
-### 形式化证明与概率
+### 概率、几何与形式化证明
 
 - [A Machine-Checked Proof in Lean 4 that Every Infinite-Dimensional Banach Space is Homeomorphic to Its Unit Sphere](https://github.com/zianyan233/banach-sphere-homeomorphism-lean4) · [PDF](https://github.com/zianyan233/banach-sphere-homeomorphism-lean4/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24931561)
 - [Refutation of the Simple Random Walk Green's Function Metric Conjecture on ℤⁿ](https://github.com/zianyan233/random-walk-green-metric-refutation) · [PDF](https://github.com/zianyan233/random-walk-green-metric-refutation/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24931567)
+- [Two Rare Distances for Fifteen and Sixteen Points in the Plane (Erdős Problem #132)](https://github.com/zianyan233/erdos-132-planar-distances) · [PDF](https://github.com/zianyan233/erdos-132-planar-distances/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24934468)
 
 ## 研究笔记与部分结果（11 条）
 
