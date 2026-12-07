@@ -1,0 +1,4 @@
+small e=32 N=6 exact_states=3262623 nonempty_even_parents=7139 max_even_depth=99 counterexamples=0
+small e=15 N=8 exact_states=735471 nonempty_even_parents=4844 max_even_depth=48 counterexamples=0
+small e=10 N=10 exact_states=352716 nonempty_even_parents=4367 max_even_depth=34 counterexamples=0
+small e=8 N=12 exact_states=293930 nonempty_even_parents=5004 max_even_depth=28 counterexamples=0

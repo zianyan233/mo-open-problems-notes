@@ -1,0 +1,80 @@
+Andrasfai(2)            n= 5 alpha= 2 chi_f=  5/2 3col=True
+Andrasfai(3)            n= 8 alpha= 3 chi_f=  8/3 3col=True
+Andrasfai(4)            n=11 alpha= 4 chi_f= 11/4 3col=True
+Andrasfai(5)            n=14 alpha= 5 chi_f= 14/5 3col=True
+Andrasfai(6)            n=17 alpha= 6 chi_f= 17/6 3col=True
+Andrasfai(7)            n=20 alpha= 7 chi_f= 20/7 3col=True
+Andrasfai(8)            n=23 alpha= 8 chi_f= 23/8 3col=True
+Petersen                n=10 alpha= 4 chi_f=  5/2 3col=True
+Clebsch                 n=16 alpha= 5 chi_f= 16/5 3col=False
+Groetzsch               n=11 alpha= 5 chi_f=29/10 3col=False
+Groetzsch minus 0       n=10 alpha= 5 chi_f=  8/3 3col=True
+Groetzsch minus 5       n=10 alpha= 4 chi_f= 14/5 3col=True
+Groetzsch minus 10      n=10 alpha= 5 chi_f=  5/2 3col=True
+K3 x Clebsch: n=48 alpha=16 chi_f=3; independent M checked: 393
+random n=9: range [2, 5/2]; max seed=7 alpha=5 m=12
+random n=12: range [2, 5/2]; max seed=7 alpha=6 m=19
+random n=15: range [5/2, 11/4]; max seed=6 alpha=7 m=28
+random n=18: range [5/2, 17/6]; max seed=6 alpha=8 m=39
+random n=21: range [8/3, 26/9]; max seed=0 alpha=9 m=53
+cyclic 1 2 verified all edges and triangles
+cyclic 2 5 verified all edges and triangles
+cyclic 3 14 verified all edges and triangles
+cyclic 4 41 verified all edges and triangles
+cyclic 5 122 verified all edges and triangles
+cyclic 6 365 verified all edges and triangles
+cyclic 7 1094 verified all nonzero differences
+cyclic 8 3281 verified all nonzero differences
+cyclic 9 9842 verified all nonzero differences
+cyclic 10 29525 verified all nonzero differences
+cyclic 11 88574 verified all nonzero differences
+K9: 3-color restriction SAT; triangle and proper-label checks passed
+K10: 3-color restriction SAT; triangle and proper-label checks passed
+K11: 3-color restriction SAT; triangle and proper-label checks passed
+K12: 3-color restriction SAT; triangle and proper-label checks passed
+circulant 14 3 SAT 0110220 nodes 12
+circulant 15 3 UNSAT (circulants only) nodes 11
+circulant 41 4 SAT 01020201030301132321 nodes 18249
+circulant 42 4 UNSAT (circulants only) nodes 80903
+plane shapes 4,5: 90 45
+3D size 15 plane-admissible orbits 4 feasible orbits 0
+3D size 14 plane-admissible orbits 50 feasible orbits 37
+3D feasible 14-sets 33831 reps 37
+K42 case 1/37: 6032 supports UNSAT (8.27s)
+K42 case 2/37: 4556 supports UNSAT (3.42s)
+K42 case 3/37: 3695 supports UNSAT (3.32s)
+K42 case 4/37: 3239 supports UNSAT (2.83s)
+K42 case 5/37: 5953 supports UNSAT (8.71s)
+K42 case 6/37: 4451 supports UNSAT (6.21s)
+K42 case 7/37: 3014 supports UNSAT (2.23s)
+K42 case 8/37: 1013 supports UNSAT (0.52s)
+K42 case 9/37: 3040 supports UNSAT (3.16s)
+K42 case 10/37: 3675 supports UNSAT (1.56s)
+K42 case 11/37: 996 supports UNSAT (0.51s)
+K42 case 12/37: 1021 supports UNSAT (0.53s)
+K42 case 13/37: 3876 supports UNSAT (3.30s)
+K42 case 14/37: 3328 supports UNSAT (3.30s)
+K42 case 15/37: 3930 supports UNSAT (2.85s)
+K42 case 16/37: 3627 supports UNSAT (2.16s)
+K42 case 17/37: 4176 supports UNSAT (5.24s)
+K42 case 18/37: 1722 supports UNSAT (1.04s)
+K42 case 19/37: 4792 supports UNSAT (4.69s)
+K42 case 20/37: 4403 supports UNSAT (3.78s)
+K42 case 21/37: 0 supports UNSAT (0.08s)
+K42 case 22/37: 4056 supports UNSAT (5.92s)
+K42 case 23/37: 3628 supports UNSAT (3.10s)
+K42 case 24/37: 0 supports UNSAT (0.08s)
+K42 case 25/37: 6409 supports UNSAT (4.95s)
+K42 case 26/37: 4527 supports UNSAT (4.38s)
+K42 case 27/37: 5662 supports UNSAT (2.28s)
+K42 case 28/37: 1998 supports UNSAT (1.05s)
+K42 case 29/37: 2906 supports UNSAT (3.37s)
+K42 case 30/37: 5223 supports UNSAT (2.33s)
+K42 case 31/37: 1742 supports UNSAT (1.28s)
+K42 case 32/37: 1875 supports UNSAT (1.00s)
+K42 case 33/37: 5356 supports UNSAT (4.22s)
+K42 case 34/37: 5886 supports UNSAT (7.85s)
+K42 case 35/37: 1993 supports UNSAT (0.66s)
+K42 case 36/37: 6986 supports UNSAT (13.03s)
+K42 case 37/37: 9132 supports UNSAT (18.02s)
+K42: all 137918 section-compatible placements excluded; unrestricted UNSAT

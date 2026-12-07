@@ -1,0 +1,19 @@
+self-test: exact feasible/infeasible LP, 3-cut NO/4-cut YES lower bound, padded/degenerate cuts, identical and flat-support circle PASS
+
+input=grid_trap.json cuts=4 raw-owner-words
+{"rows": [["48", "0", "0", "22", "0", "0", "0"], ["21", "0", "0", "119", "0", "0", "0"], ["1", "1", "1", "1", "1", "1", "1"]], "weights": [1, 2, 4], "circle": [{"gap": "-25/224", "min_arc_lift": ["0", "5/168"], "strong_arc_lift": ["19/168", "43/168"]}, {"gap": "-150/833", "min_arc_lift": ["309/833", "397/833"], "strong_arc_lift": ["159/833", "397/833"]}, {"gap": "-1/14", "min_arc_lift": ["1/2", "15/14"], "strong_arc_lift": ["333/686", "725/686"]}], "owners": [0, 0, 2, 1, 2], "cuts": ["0", "5/168", "1051/16464", "2539/5488"], "values": ["1/7", "2/7", "4/7"]}
+
+input=fixed_singleton.json cuts=4 raw-owner-words
+{"rows": [["6", "6", "6", "6", "6", "6"], ["7", "7", "6", "5", "5", "6"], ["2", "5", "7", "6", "9", "7"]], "weights": [3, 2, 4], "circle": [{"gap": "1/324", "min_arc_lift": ["41/54", "59/54"], "strong_arc_lift": null}, {"gap": "-2/63", "min_arc_lift": ["0", "4/21"], "strong_arc_lift": ["5/19", "9/19"]}, {"gap": "-1/9", "min_arc_lift": ["2/3", "1"], "strong_arc_lift": ["19/102", "32/51"]}], "owners": [0, 0, 0, 1, 2], "cuts": ["0", "0", "1/3", "17/30"], "values": ["1/3", "2/9", "49/90"]}
+
+input=lower_bound.json cuts=3 raw-owner-words
+{"rows": [["1", "0", "1", "0", "1", "0"], ["0", "1", "0", "0", "0", "0"], ["0", "0", "0", "1", "0", "0"]], "weights": [9, 1, 1], "circle": [{"gap": "2/11", "min_arc_lift": ["0", "49/66"], "strong_arc_lift": null}, {"gap": "-1/11", "min_arc_lift": ["1/6", "2/11"], "strong_arc_lift": ["4/33", "2/11"]}, {"gap": "-1/11", "min_arc_lift": ["1/2", "17/33"], "strong_arc_lift": ["5/11", "17/33"]}], "owners": null}
+
+input=lower_bound.json cuts=4 raw-owner-words
+{"rows": [["1", "0", "1", "0", "1", "0"], ["0", "1", "0", "0", "0", "0"], ["0", "0", "0", "1", "0", "0"]], "weights": [9, 1, 1], "circle": [{"gap": "2/11", "min_arc_lift": ["0", "49/66"], "strong_arc_lift": null}, {"gap": "-1/11", "min_arc_lift": ["1/6", "2/11"], "strong_arc_lift": ["4/33", "2/11"]}, {"gap": "-1/11", "min_arc_lift": ["1/2", "17/33"], "strong_arc_lift": ["5/11", "17/33"]}], "owners": [0, 1, 0, 2, 0], "cuts": ["1/6", "2/11", "9/22", "17/33"], "values": ["9/11", "1/11", "1/11"]}
+
+input=distinct_lower_bound.json cuts=3 raw-owner-words
+{"rows": [["2", "0", "1", "0", "10000", "5", "1", "0", "26", "4", "0", "0"], ["0", "6", "5", "2", "1", "20", "40", "40", "20", "1", "10002", "18"], ["0", "20", "0", "20", "0", "20", "0", "0", "0", "0", "2", "20"]], "weights": [1, 3, 37], "circle": [{"gap": "-101539961/4163550000", "min_arc_lift": ["1/3", "550013/1640000"], "strong_arc_lift": ["13/40", "550013/1640000"]}, {"gap": "-496788/6959053", "min_arc_lift": ["117820045/167017272", "1709741/2036796"], "strong_arc_lift": ["11698039/24600000", "2063039/2460000"]}, {"gap": "38803/411599", "min_arc_lift": ["5/6", "22/15"], "strong_arc_lift": null}], "owners": null}
+
+input=distinct_lower_bound.json cuts=4 raw-owner-words
+{"rows": [["2", "0", "1", "0", "10000", "5", "1", "0", "26", "4", "0", "0"], ["0", "6", "5", "2", "1", "20", "40", "40", "20", "1", "10002", "18"], ["0", "20", "0", "20", "0", "20", "0", "0", "0", "0", "2", "20"]], "weights": [1, 3, 37], "circle": [{"gap": "-101539961/4163550000", "min_arc_lift": ["1/3", "550013/1640000"], "strong_arc_lift": ["13/40", "550013/1640000"]}, {"gap": "-496788/6959053", "min_arc_lift": ["117820045/167017272", "1709741/2036796"], "strong_arc_lift": ["11698039/24600000", "2063039/2460000"]}, {"gap": "38803/411599", "min_arc_lift": ["5/6", "22/15"], "strong_arc_lift": null}], "owners": [2, 0, 2, 1, 2], "cuts": ["1/3", "550013/1640000", "5746499/12300000", "343833/410000"], "values": ["1/41", "3/41", "37/41"]}

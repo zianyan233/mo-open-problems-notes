@@ -1,0 +1,19 @@
+seed 423115
+example [(10, 0), (3, 12), (0, 4)] k 1 forced-A [-2, -1, -12] V -1 sum-policy 3 two-head -1
+example [(10, 0), (3, 12), (0, 6)] k 1 forced-A [-2, -3, -12] V -2 sum-policy 3 two-head -2
+example [(14, 6), (1, 14), (15, 1), (12, 9), (4, 13)] k 2 forced-A [2, -6, 2, 0, -4] V 2 sum-policy 9 two-head 2
+  t 4 move values {0: 2, 1: -6, 2: 2, 3: 0, 4: -4} optimal [0, 2]
+  t 3 move values {1: -12, 2: -3, 3: -8, 4: -12} optimal [1, 4]
+  t 2 move values {2: 2, 3: -1, 4: -5} optimal [2]
+  t 1 move values {3: -9, 4: -13} optimal [4]
+  leftover (3,)
+example [(6, 6), (2, 3), (5, 1), (4, 0), (0, 4), (4, 0), (2, 3)] k 3 forced-A [5, -2, 0, 0, -2, 0, -2] V 5 sum-policy 4 two-head 6
+  B replies after 0 {1: -1, 2: 0, 3: 2, 4: 0, 5: 2, 6: -1}
+partial k>=2: 20000; kernel+dominance discrepancies 0; strictly shrunk 11233
+n histogram [(5, 2538), (6, 2500), (7, 2473), (8, 2480), (9, 2583), (10, 2482), (11, 2529), (12, 2415)] k histogram [(2, 10493), (3, 5325), (4, 2902), (5, 1280)]
+partial value discrepancies: sum-policy 13284 two-head 9
+native Fraction alpha-beta spot checks 193 discrepancies 0
+one round 20000; special formula and reduced DP discrepancies 0
+full 20000; special formula and reduced DP discrepancies 0
+n=14 k=7 value -26231/4095
+boundary checks n=0,1,13,14 all valid k: PASS

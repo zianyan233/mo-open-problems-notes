@@ -1,0 +1,3 @@
+literal (e,k,x,q) tests=9793 winning_pairs=1134 winning_nonhalf=918 violations=0
+one-lie pure capacity vs Pelc: k=0..22 matched; Win(4,(3,0))=0
+literal comparisons=5488 regression (u,v,mid)=110
