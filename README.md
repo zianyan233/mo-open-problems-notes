@@ -83,3 +83,8 @@ Cite Yuanhongde Wang (王袁宏德, ORCID `0009-0002-0915-1481`), *Open Math & T
 ---
 
 *(See also [`truthful-nonexcludable-cake-sharing`](https://github.com/zianyan233/truthful-nonexcludable-cake-sharing) — DOI [`10.5281/zenodo.24920768`](https://doi.org/10.5281/zenodo.24920768) — for the standalone preprint, exact polynomial-time algorithm, and Lean 4 formalizations answering MathOverflow 386375 and Bei–Lu–Suksompong Theorem 6.2.)*
+
+
+## December 22, 2026 — additional partial research
+
+- [Directed Detour4: exact continuation states](directed-detour4/README.md) — scoped results and exact finite replay; unrestricted Detour4 remains open in this work. No new Lean verification or DOI is claimed for this update.
